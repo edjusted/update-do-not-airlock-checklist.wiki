@@ -4,6 +4,10 @@ Welcome to the update-do-not-airlock-checklist wiki!
 Archived resources from the Wicked Realm Star Trek Timelines forums.<br />
 
 Page updated 10/8/25<br /><br />
+
+You can get updates to this page via RSS using this link: https://github.com/edjusted/update-do-not-airlock-checklist/wiki.atom<br /><br />
+Or you can try using a service like visualping.io (though I personally haven't been able to create a login all day).<br /><br />
+
   
 
 

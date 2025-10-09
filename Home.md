@@ -9,7 +9,7 @@ Or you can try using a service like visualping.io (though I personally haven't b
 
 You can also use this Github "issue" like a forum thread: https://github.com/edjusted/update-do-not-airlock-checklist/issues/1
 <br />
-This way, you can get notifications via email.<br /><br /><br />
+This way, you can get notifications via email.<br /><br /><br /><br />
 
 Other archived resources from the Wicked Realm Star Trek Timelines forums.<br /><br />
 

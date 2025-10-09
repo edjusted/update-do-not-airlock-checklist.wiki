@@ -5,7 +5,6 @@ Updated 10/3/25<br />
 [ Do Not Airlock Checklist v6.55 10/3/25](https://docs.google.com/spreadsheets/d/1lEfZa4Tayb8QBqlfPoTURfQdgs_i92XZ3kra5Dv0qxo/edit?usp=sharing)<br /><br />
 
 You can get updates to this page via RSS using this link: https://github.com/edjusted/update-do-not-airlock-checklist/wiki.atom<br /><br />
-Or you can try using a service like visualping.io (though I personally haven't been able to create a login all day).<br /><br />
 
 You can also use this Github "issue" like a forum thread: https://github.com/edjusted/update-do-not-airlock-checklist/issues/1
 <br />

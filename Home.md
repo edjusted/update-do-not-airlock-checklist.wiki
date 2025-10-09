@@ -8,7 +8,8 @@ You can get updates to this page via RSS using this link: https://github.com/edj
 Or you can try using a service like visualping.io (though I personally haven't been able to create a login all day).<br /><br />
 
 You can also use this Github "issue" like a forum thread: https://github.com/edjusted/update-do-not-airlock-checklist/issues/1
-<br /><br /><br /><br />
+<br />
+This way, you can get notifications via email.<br /><br /><br />
 
 Other archived resources from the Wicked Realm Star Trek Timelines forums.<br /><br />
 

@@ -3,7 +3,7 @@ Page updated 02/06/26<br /><br />
 
 Updated 02/06/26<br />
 [ Do Not Airlock Checklist v6.58 02/06/26](https://docs.google.com/spreadsheets/d/1mogwR6LL7mpwbvDv8QZYXR2yqoc9LuRhM1PrRQlJU4o/edit?usp=sharing)<br /><br />
-⚠️ 2/6/26 Note: there is a bug in the current upgrader script that will erase some of the cells on the *Settings* tab.
+⚠️ 2/6/26 Note: there is a bug in the current upgrader script that will erase some of the cells on the **Settings** tab.
 The affected cells are F113 to F153. If you're using the upgrader script, you can fix it by manually copying/pasting those cells from the GS linked to above.
 Sorry about that. This will be fixed in the next version, if not sooner.
 

@@ -3,9 +3,13 @@ Page updated 06/15/26<br /><br />
 
 Updated 06/15/26<br />
 [ Do Not Airlock Checklist v6.63 06/15/26](https://docs.google.com/spreadsheets/d/1tdae85dltpdOhHvIhNTN5cy4ZCemqyYymaClDBXZ7N4/edit?usp=sharing<br /><br />
+☝️ Note that this is a revamped version that will allow for "pushed" and/or "auto" updates, meaning that you will be able to keep the existing Google Sheet without having to make new copies.<br />
 
+This also sets the foundation for more frequent updates, assuming no tribbles...but hopefully, they'll be no tribble at all.
+<br />
+<br />
 
-You can get updates to this page via RSS using this link: https://github.com/edjusted/update-do-not-airlock-checklist/wiki.atom<br /><br />
+👉 You can get updates to this page via RSS using this link: https://github.com/edjusted/update-do-not-airlock-checklist/wiki.atom<br /><br />
 
 You can also use this Github "issue" like a forum thread: https://github.com/edjusted/update-do-not-airlock-checklist/issues/1
 <br />

@@ -26,13 +26,10 @@ This way, you can get notifications via email.<br /><br /><br />
   1. When you open the original GS (Google Sheet), wait a few seconds for "things to settle" *before* making a copy of it.
   2. After you've made a copy, wait a few seconds for things to settle on your copy *then* click the "Punch It" button.
 
-If it still doesn't work, go to the Extensions menu and select Apps Script.<br />
-
-A new tab will open and you should see a bunch of code.<br />
-
-If you *do* see the code, go back and try clicking the Punch It button again.<br />
-
-If you *don't* see the code, try making a new copy of the original GS.
+If it still doesn't work, go to the **Extensions** menu and select **Apps Script**.  
+A new tab will open and you should see a bunch of code.  
+&nbsp;&nbsp;If you *do* see the code, try clicking the **Punch It** button again.  
+&nbsp;&nbsp;If you *don't* see the code, try making a new copy of the original GS.
 
 
 

@@ -13,9 +13,28 @@ This also sets the foundation for more frequent updates, assuming no tribbles...
 
 You can also use this Github "issue" like a forum thread: https://github.com/edjusted/update-do-not-airlock-checklist/issues/1
 <br />
-This way, you can get notifications via email.<br /><br /><br /><br />
+This way, you can get notifications via email.<br /><br /><br />
 
-Other archived resources from the Wicked Realm Star Trek Timelines forums.<br /><br />
+
+## # Common problems/solutions
+
+**Issue:** Clicking **Punch It** gives me an error saying "_Script function initialSetup could not be found._"
+
+**Cause:** Weird Google hiccup 🤷🏻‍♂️
+
+**Solution(s):**
+  1. When you open the original GS (Google Sheet), wait a few seconds for "things to settle" *before* making a copy of it.
+  2. After you've made a copy, wait a few seconds for things to settle on your copy *then* click the "Punch It" button.
+
+If it still doesn't work, go to the Extensions menu and select Apps Script.
+A new tab will open and you should see a bunch of code.
+If you *do* see the code, go back and try clicking the Punch It button again.
+If you *don't* see the code, try making a new copy of the original GS.
+
+
+
+<br /><br /><br />
+### Other archived resources from the Wicked Realm Star Trek Timelines forums.<br /><br />
 
 
 Updated 8/21/25<br />

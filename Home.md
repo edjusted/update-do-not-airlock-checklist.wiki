@@ -29,12 +29,12 @@ This way, you can get notifications via email.<br /><br /><br />
 If it still doesn't work, go to the **Extensions** menu and select **Apps Script**.  
 A new tab will open and you should see a bunch of code.<br />
 
-&nbsp;&nbsp;If you *do* see the code, try...  
+&nbsp;&nbsp;If you ***do*** see the code, try...  
 &nbsp;&nbsp;&nbsp;&nbsp;1. Refresh your GS  
 &nbsp;&nbsp;&nbsp;&nbsp;2. Wait for it to finish loading  
 &nbsp;&nbsp;&nbsp;&nbsp;3. Click the "**Punch It**" button again<br />
 
-&nbsp;&nbsp;If you *don't* see the code, try making a new copy of the original GS.
+&nbsp;&nbsp;If you ***don't*** see the code, try making a new copy of the original GS.
 
 
 

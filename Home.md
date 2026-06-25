@@ -20,7 +20,7 @@ This way, you can get notifications via email.<br /><br /><br />
 
 **Issue:** Clicking **Punch It** gives me an error saying "_Script function initialSetup could not be found._"
 
-**Cause:** Weird Google hiccup that seems to happen if you "do things too fast"(?) 🤷🏻‍♂️
+**Cause:** This seems to be a weird Google hiccup that happens if you "do things too fast"(?) 🤷🏻‍♂️
 
 **Solution(s):**
   1. When you open the original GS (Google Sheet), wait a few seconds for "things to settle" *before* making a copy of it.

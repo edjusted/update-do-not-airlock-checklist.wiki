@@ -16,19 +16,24 @@ You can also use this Github "issue" like a forum thread: https://github.com/edj
 This way, you can get notifications via email.<br /><br /><br />
 
 
-## # Common problems/solutions
+## # Common problems/solutions<br />
 
-**Issue:** Clicking **Punch It** gives me an error saying "_Script function initialSetup could not be found._"
+**Issue:** Clicking **Punch It** gives me an error saying "_Script function initialSetup could not be found._"<br />
 
-**Cause:** This seems to be a weird Google hiccup that happens if you "do things too fast"(?) 🤷🏻‍♂️
+**Cause:** This seems to be a weird Google hiccup that happens if you "do things too fast"(?) 🤷🏻‍♂️<br />
 
-**Solution(s):**
+**Solution(s):**<br />
   1. When you open the original GS (Google Sheet), wait a few seconds for "things to settle" *before* making a copy of it.
   2. After you've made a copy, wait a few seconds for things to settle on your copy *before* clicking the "**Punch It**" button.
 
 If it still doesn't work, go to the **Extensions** menu and select **Apps Script**.  
-A new tab will open and you should see a bunch of code.  
-&nbsp;&nbsp;If you *do* see the code, try clicking the **Punch It** button again.  
+A new tab will open and you should see a bunch of code.<br />
+
+&nbsp;&nbsp;If you *do* see the code, try...  
+&nbsp;&nbsp;&nbsp;&nbsp;1. Refresh your GS  
+&nbsp;&nbsp;&nbsp;&nbsp;2. Wait for it to finish loading  
+&nbsp;&nbsp;&nbsp;&nbsp;3. Click the "**Punch It**" button again<br />
+
 &nbsp;&nbsp;If you *don't* see the code, try making a new copy of the original GS.
 
 

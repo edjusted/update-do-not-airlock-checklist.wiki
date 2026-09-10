@@ -1,8 +1,8 @@
 
-Page updated 08/08/26<br /><br />
+Page updated 09/10/26<br /><br />
 
-Updated 08/08/26<br />
-[ Do Not Airlock Checklist v6.66 08/04/26](https://docs.google.com/spreadsheets/d/18rvtTytvmp2RhvAeuRL0pLTlz58Fl3kUlH8TgBfe6Zg/edit?usp=sharing<br /><br />
+Updated 09/10/26<br />
+[ Do Not Airlock Checklist v6.67 09/10/26](https://docs.google.com/spreadsheets/d/1XQvOknFsY4j_noaTLbFeNf5IIlpoh30edk92KnsTMDo/edit?usp=sharing<br /><br />
 ☝️ Note that this is a revamped version that will allow for "pushed" and/or "auto" updates, meaning that you will be able to keep the existing Google Sheet without having to make new copies.<br />
 
 This also sets the foundation for more frequent updates, assuming no tribbles...but hopefully, they'll be no tribble at all.
